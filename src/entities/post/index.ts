@@ -1,4 +1,5 @@
 export { PostCard } from './ui/PostCard'
 export { PostList } from './ui/PostList'
-export { usePostApi } from './api/post-api'
+export { useGetAllPosts } from './api/get-all-posts'
+export { useGetPostById } from "./api/get-post-by-id"
 export type { Post } from './model/types'

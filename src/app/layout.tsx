@@ -32,7 +32,7 @@ export default function RootLayout({
       className={cn("h-full", "antialiased", geistSans.variable, geistMono.variable, "font-sans", inter.variable)}
     >
       <body className="min-h-full flex flex-col">
-        <main className="flex flex-col flex-1 items-center justify-center bg-background font-sans container w-full px-3">
+        <main className="bg-background font-sans container w-full px-3 mx-auto">
           <TanstackProvider>
             {children}
           </TanstackProvider>

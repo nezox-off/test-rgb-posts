@@ -1,5 +1,8 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/shared/ui/card"
 import type { Post } from "../model/types"
+import { Button } from "@/shared/ui/button"
+import { ArrowRight } from "lucide-react"
+import Link from "next/link"
 
 interface Props {
   post: Post
@@ -22,8 +25,12 @@ export const PostCard = ({ post }: Props) => {
           {post.body}
         </p>
         <div className="flex items-center justify-between border-t border-border pt-3">
-          <span className="text-[11px] text-muted-foreground">user {post.userId}</span>
-          <span className="text-muted-foreground text-xs">→</span>
+          <Button variant="ghost" size="sm" asChild className="gap-1.5 text-muted-foreground hover:text-foreground group">
+            <Link href={`/posts/${post.id}`}>
+              Детальніше
+              <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+            </Link>
+          </Button>
         </div>
       </CardContent>
     </Card>
